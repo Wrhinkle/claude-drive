@@ -1,0 +1,13 @@
+{
+  "name": "claude-drive",
+  "version": "0.1.0",
+  "description": "MCP server for vehicle control systems — throttle, braking, steering, HVAC, navigation, and diagnostics via Claude Code",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  }
+}
